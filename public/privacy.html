@@ -17,6 +17,8 @@
     main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
     h1 { font-size: 1.6rem; margin: 0 0 4px; }
     h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+    h3 { font-size: 1rem; margin: 20px 0 4px; }
+    code { font-size: .9em; }
     .muted { color: var(--muted); font-size: .9rem; }
     a { color: var(--accent); }
     ul { padding-left: 1.2em; }
@@ -25,35 +27,70 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: 28 December 2026</p>
+  <p class="muted">Last updated: 29 December 2026</p>
 
-  <p>This policy covers the personal tools I build and use under my own Google Cloud
-  projects, including <strong>CCTV Uploader</strong>. These tools are private and
-  intended for my own use only. They are not offered to the public.</p>
+  <p>This policy applies to the personal apps, scripts, and integrations that I build
+  for myself and run under my own accounts, such as my own Google Cloud projects.
+  These apps are made for my own personal use only. They are not published, sold,
+  or offered to anyone else, and the only user is me.</p>
 
-  <h2>What the app does</h2>
-  <p>CCTV Uploader copies video recordings from my own home security camera to my own
-  Google Drive account as an off-site backup.</p>
+  <h2>Who is responsible</h2>
+  <p>I, Vikri Usman Rizky, build and operate these apps for myself. I am the only
+  person whose accounts and data they work with.</p>
 
-  <h2>Data accessed</h2>
+  <h2>What data is accessed</h2>
   <ul>
-    <li>The app uses the Google Drive API with the narrowest practical scope. It only creates,
-        reads, and deletes the files that it uploads itself.</li>
-    <li>It does not read, scan, or modify any other files in Google Drive.</li>
-    <li>It does not access Gmail, contacts, calendar, or any other Google service.</li>
+    <li>Each app only accesses the data it needs to do its job. Where a service offers
+        permission scopes, the narrowest practical scope is used.</li>
+    <li>Data comes only from my own accounts and my own devices.</li>
+    <li>No app collects data about other people, except what my own devices record in
+        normal use (for example, a home security camera recording its surroundings).</li>
   </ul>
 
-  <h2>Storage and sharing</h2>
+  <h2>How data is used</h2>
   <ul>
-    <li>Recordings are stored only on my own computer and in my own Google Drive.</li>
-    <li>No data is sold, shared with, or transferred to any third party.</li>
-    <li>No analytics, advertising, or tracking is performed by the app.</li>
-    <li>Old recordings are deleted automatically after a short retention period.</li>
+    <li>Data is used only to provide the app's own function for me.</li>
+    <li>No data is sold, rented, or shared with any third party.</li>
+    <li>No data is used for advertising, profiling, analytics, or training models.</li>
+    <li>Use of information received from Google APIs follows the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
+        including its Limited Use requirements.</li>
   </ul>
+
+  <h2>Storage and retention</h2>
+  <ul>
+    <li>Data is stored only on devices I own and in my own cloud accounts.</li>
+    <li>Data is kept only as long as the app needs it, and is then deleted automatically
+        or manually.</li>
+    <li>Credentials and access tokens are stored privately on my own devices and are
+        never published.</li>
+  </ul>
+
+  <h2>Apps covered by this policy</h2>
+
+  <h3>CCTV Uploader</h3>
+  <ul>
+    <li><strong>Purpose:</strong> copies video recordings from my own home security
+        camera to my own Google Drive as an off-site backup.</li>
+    <li><strong>Google access:</strong> Google Drive API with the
+        <code>drive.file</code> scope. The app can only see and manage the files it uploads
+        itself. It cannot read, scan, or change any other file in my Drive, and it does
+        not use Gmail, Contacts, Calendar, or any other Google service.</li>
+    <li><strong>Retention:</strong> recordings are deleted automatically from the local
+        device and from Google Drive after a short period, currently a few days.</li>
+  </ul>
+
+  <p class="muted">Other personal apps may be added to this list over time. Each one will
+  follow the same principles described above.</p>
 
   <h2>Revoking access</h2>
-  <p>Access can be revoked at any time from
+  <p>Access granted to any of these apps through a Google account can be revoked at any
+  time from
   <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account › Third-party connections</a>.</p>
+
+  <h2>Changes</h2>
+  <p>This policy may be updated when an app is added or changed. The date at the top shows
+  the latest revision.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy can be sent through
